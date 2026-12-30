@@ -214,6 +214,7 @@ Server runs at `http://localhost:8080`
 ## Try It Out
 
 Visit [zetl.zachmonroe.cloud](https://zetl.zachmonroe.cloud):
+UPDATE: this home lab has been repurposed and the site is no longer live. feel free to launch your own build and check it out
 
 1. Create an account (no email verification required for signup)
 2. Add your favorite quotes with author, book, and tags
