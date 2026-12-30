@@ -13,7 +13,7 @@ resources:
 images:
 - name: zachmonroe/zetl
   newName: zachmonroe/zetl
-  newTag: 0bea001
+  newTag: d51c110
 
 labels:
 - pairs:
